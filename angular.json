@@ -56,11 +56,6 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              },
-              {
-                "glob": "**/*",
-                "input": "./node_modules/@spartacus/smartedit/assets",
-                "output": "assets/"
               }
             ],
             "styles": [
@@ -107,7 +102,7 @@
         "serve": {
           "builder": "@angular/build:dev-server",
           "options": {
-            "proxyConfig": "proxy.conf.json"
+            "proxyConfig": "proxy.conf.js"
           },
           "configurations": {
             "production": {
@@ -133,13 +128,6 @@
               "src/styles/spartacus/storefinder.scss",
               "src/styles/spartacus/asm.scss",
               "src/styles/spartacus/product.scss"
-            ],
-            "assets": [
-              {
-                "glob": "**/*",
-                "input": "./node_modules/@spartacus/smartedit/assets",
-                "output": "assets/"
-              }
             ]
           }
         }
