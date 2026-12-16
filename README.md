@@ -1,7 +1,7 @@
 # SAP Composable Storefront (Spartacus) + Contentstack — Powertools Demo
 
-A B2B powertools storefront built with **Angular 21** and **SAP Composable Storefront
-(Spartacus `221121.15.1`)**, using the
+A powertools storefront on SAP's `powertools-spa` sample site, built with **Angular 21** and
+**SAP Composable Storefront (Spartacus `221121.15.1`)**, using the
 [`@contentstack/contentstack-spartacus-connector`](https://github.com/contentstack/contentstack-spartacus-connector)
 to drive its CMS layer from **Contentstack**.
 
@@ -152,6 +152,5 @@ tokens** — safe to ship in the client bundle (they can only read already-publi
 write or delete). They are kept out of git history for portability/rotation hygiene, not because
 they're a runtime secret.
 
-<!-- TODO(docs URL): replace both placeholder links below with the published guide's URL. -->
-[demo-guide]: https://www.contentstack.com/docs/TODO-sap-composable-storefront-demos-guide
-[demo-troubleshooting]: https://www.contentstack.com/docs/TODO-sap-composable-storefront-demos-guide#troubleshooting
+[demo-guide]: https://www.contentstack.com/docs/marketplace/sap-composable-storefront-demos-setup
+[demo-troubleshooting]: https://www.contentstack.com/docs/marketplace/sap-composable-storefront-demos-setup#troubleshooting
