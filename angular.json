@@ -11,7 +11,7 @@
       "projectType": "application",
       "schematics": {
         "@spartacus/schematics:add-spartacus": {
-          "featureLevel": "6.7"
+          "featureLevel": "221121.15"
         },
         "@schematics/angular:component": {
           "style": "scss",
@@ -56,11 +56,6 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              },
-              {
-                "glob": "**/*",
-                "input": "./node_modules/@spartacus/smartedit/assets",
-                "output": "assets/"
               }
             ],
             "styles": [
@@ -107,7 +102,7 @@
         "serve": {
           "builder": "@angular/build:dev-server",
           "options": {
-            "proxyConfig": "proxy.conf.json"
+            "proxyConfig": "proxy.conf.js"
           },
           "configurations": {
             "production": {
@@ -120,28 +115,7 @@
           "defaultConfiguration": "development"
         },
         "test": {
-          "builder": "@angular/build:unit-test",
-          "options": {
-            "stylePreprocessorOptions": {
-              "includePaths": ["node_modules/"]
-            },
-            "styles": [
-              "src/styles/spartacus/user.scss",
-              "src/styles/spartacus/cart.scss",
-              "src/styles/spartacus/order.scss",
-              "src/styles/spartacus/checkout.scss",
-              "src/styles/spartacus/storefinder.scss",
-              "src/styles/spartacus/asm.scss",
-              "src/styles/spartacus/product.scss"
-            ],
-            "assets": [
-              {
-                "glob": "**/*",
-                "input": "./node_modules/@spartacus/smartedit/assets",
-                "output": "assets/"
-              }
-            ]
-          }
+          "builder": "@angular/build:unit-test"
         }
       }
     }
